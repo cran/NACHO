@@ -1,7 +1,7 @@
 Type: Package
 Package: NACHO
 Title: NanoString Quality Control Dashboard
-Version: 3.0.2
+Version: 3.0.3
 Authors@R: 
     c(person(given = "Mickaël",
              family = "Canouil",
@@ -36,15 +36,15 @@ BugReports: https://github.com/mcanouil/NACHO/issues
 Depends: R (>= 4.3)
 Imports: methods, utils, grDevices, bslib (>= 0.10.0), brand.yml (>=
         0.1.0), cli (>= 3.6.0), data.table, ggplot2 (>= 4.0.0), ggforce
-        (>= 0.5.0), ggrepel (>= 0.9.6), htmltools (>= 0.5.9), promises
-        (>= 1.3.2), rlang (>= 1.1.0), S7 (>= 0.2.2), scales (>= 1.4.0),
+        (>= 0.6.0), ggrepel (>= 0.9.6), htmltools (>= 0.5.9), promises
+        (>= 1.3.2), rlang (>= 1.1.0), S7 (>= 1.0.0), scales (>= 1.4.0),
         shiny (>= 1.11.0), yaml (>= 2.3.12)
 Suggests: chromote (>= 0.5.1), colorspace (>= 2.1-3), gdtools (>=
         0.5.2), ggiraph (>= 0.9.6), jsonlite (>= 2.0.0), knitr (>=
         1.39), later, mirai (>= 2.7.3), parallel, png (>= 0.1-9),
         quarto (>= 1.5.1), reactable (>= 0.4.5), rmarkdown (>= 1.16),
         roxygen2 (>= 8.1.0), shinytest2 (>= 0.5.1), testthat (>=
-        3.1.5), vdiffr (>= 1.0.9), withr, covr (>= 3.3.2), Biobase,
+        3.1.5), vdiffr (>= 1.0.9), withr, covr (>= 4.1.0), Biobase,
         GEOquery, limma, NanoStringNCTools, NormqPCR, RUVSeq,
         S4Vectors, SummarizedExperiment
 biocViews:
@@ -67,11 +67,11 @@ Collate: 'GSE74821.R' 'NACHO-package.R' 'thresholds.R' 'qc.R'
         'methods.R' 'normalise.R' 'plot_worker.R' 'read_nacho.R'
         'read_rcc.R' 'utils.R' 'visualise.R' 'zzz.R'
 NeedsCompilation: no
-Packaged: 2026-11-18 21:23:48 UTC; runner
+Packaged: 2026-12-18 19:35:35 UTC; runner
 Author: Mickaël Canouil [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-3396-4549>),
   Roderick Slieker [aut] (ORCID: <https://orcid.org/0000-0003-0961-9152>),
   Gerard Bouland [aut]
 Maintainer: Mickaël Canouil <pro@mickael.canouil.dev>
 Repository: CRAN
-Date/Publication: 2026-11-19 01:30:02 UTC
+Date/Publication: 2026-12-19 00:40:02 UTC
